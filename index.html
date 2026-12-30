@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover,interactive-widget=resizes-content">
+<title>Black phone</title><meta name="description" content="A simulated black phone you can use: glass home screen, real Telegram messages, and wiring that matters."><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#04050b"><meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' blob: data:; media-src blob: mediastream:; connect-src https://api.telegram.org; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="icon.png"><link rel="apple-touch-icon" href="icon.png"><link rel="stylesheet" href="style.css"></head>
+<body>
+<main id="stage"><div id="phone">
+  <div class="face front"><i class="key" id="vu" role="button" tabindex="0" aria-label="Volume up"></i><i class="key" id="vd" role="button" tabindex="0" aria-label="Volume down"></i><i class="key" id="pw" role="button" tabindex="0" aria-label="Power"></i>
+    <div id="glass"><div id="screen" data-power="off"></div></div></div>
+  <div class="face back" aria-hidden="true"><div class="ring"><b></b><u></u></div></div>
+</div></main>
+<aside id="panel"><button id="open" aria-expanded="false" aria-controls="tools">Phone</button><div id="tools">
+  <p id="hint" role="status"></p>
+  <div class="row only-small"><button data-key="power">Power</button><button data-key="volume_up">Volume up</button><button data-key="volume_down">Volume down</button></div>
+  <button id="flip" class="only-big">Turn it over</button>
+  <label for="cut">Cut a wire</label><select id="cut"></select><p id="cutsay"></p>
+  <details><summary>What is real here</summary><ul><li>Messages are real: they travel through a Telegram bot, over your internet.</li><li>What a cut wire does comes from the judge that checked simulated black phone 2011.</li><li>This is our own software running in your browser. The phone's planned software is Android, and nothing has been built yet.</li><li>There is no radio, so normal calls and texts are handed to the device you are using.</li></ul></details>
+</div></aside>
+<script src="wires.js"></script><script src="telegram.js"></script><script src="phone.js"></script>
+</body></html>
